@@ -1,5 +1,5 @@
 {
-    "spider": "./deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059",
+    "spider": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg;md5;b87ec65ba7679c471616f968b28389c1",
     "sites": [
         {
             "key": "WexAiGuLu",
@@ -9,7 +9,6 @@
             "searchable": 1,
             "quickSearch": 1,
             "changeable": 0,
-            "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg;md5;b87ec65ba7679c471616f968b28389c1"
         }
     ],
     "parses": [{
