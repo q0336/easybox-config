@@ -1,32 +1,62 @@
-
 {
-  "spider": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg;md5;b87ec65ba7679c471616f968b28389c1",
-  "wallpaper": "",
-  "logo": "",
-  "sites": [
-    {
-      "key": "Douban",
-      "name": "免费分享",
-      "type": 3,
-      "api": "csp_NewDouBanGuard",
-      "indexs": 1,
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
-    },
-    {
-      "key": "WexAiGuLu",
-      "name": "💥咕噜┃秒播💥",
-      "type": 3,
-      "api": "csp_WexAiGuLuGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
-    }
-  ],
-  "parses": [{
-            "name": "一",
+    "spider": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg;md5;b87ec65ba7679c471616f968b28389c1",
+    "wallpaper": "https://www.loliapi.com/acg/",
+    "logo": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/3CEAE9E_773_wexfnw_20250911190012684newMediaFile.gif",
+    "sites": [
+        {
+            "key": "Douban",
+            "name": "🐮【免费分享】🐮",
+            "type": 3,
+            "api": "csp_NewDouBanGuard",
+            "indexs": 1,
+            "searchable": 0,
+            "quickSearch": 0,
+            "filterable": 0,
+            "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
+        }, {
+            "key": "Doubanaaaa",
+            "name": "🐮【更新日期:20261212】🐮",
+            "type": 3,
+            "api": "csp_NewDouBanGuard",
+            "indexs": 1,
+            "searchable": 0,
+            "quickSearch": 0,
+            "filterable": 0,
+            "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
+        }, {
+            "key": "Wexconfig",
+            "name": "🐮配置┃中心🐮",
+            "type": 3,
+            "api": "csp_PanConfigGuard",
+            "searchable": 0,
+            "changeable": 0,
+            "indexs": 0,
+            "style": {
+                "type": "list"
+            }
+        }, {
+            "key": "MyPan",
+            "name": "🐮我的┃网盘🐮",
+            "type": 3,
+            "api": "csp_MyPanGuard",
+            "searchable": 0,
+            "changeable": 0,
+            "indexs": 0,
+            "style": {
+                "type": "list"
+            }
+        }, {
+            "key": "WexAiGuLu",
+            "name": "💥咕噜┃秒播💥",
+            "type": 3,
+            "api": "csp_WexAiGuLuGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        }
+    ],
+    "parses": [{
+            "name": "王",
             "type": 1,
             "url": "http://122.228.84.103:7777/api/?key=4Dk5tdayvY6NZufEMG&url="
         }, {
@@ -34,11 +64,11 @@
             "type": 1,
             "url": "http://110.42.7.182:880/api/?key=7e84f07dc78fbb3406d64a1ab7d966b3&url="
         }, {
-            "name": "三",
+            "name": "小",
             "type": 1,
             "url": "http://43.136.176.188:91/api/?key=4ef232e96172b0bda78d393c695fe7c4&url="
         }, {
-            "name": "四",
+            "name": "帅",
             "type": 1,
             "url": "http://pan.qiaoji8.com/tvbox/neibu.php?url="
         }
@@ -200,4 +230,3 @@
         }
     ]
 }
-
