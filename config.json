@@ -1,5 +1,5 @@
 {
-  "wallpaper": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg;md5;b87ec65ba7679c471616f968b28389c1",
+  "wallpaper": "",
   "logo": "",
   "sites": [
     {
@@ -9,14 +9,15 @@
       "api": "csp_NewDouBanGuard",
       "searchable": 0,
       "quickSearch": 0
-    },{
-       "key": "WexAiGuLu",
-       "name": "💥咕噜┃秒播💥",
-       "type": 3,
-       "api": "csp_WexAiGuLuGuard",
-       "searchable": 1,
-       "quickSearch": 1,
-       "changeable": 0
+    },
+    {
+      "key": "WexAiGuLu",
+      "name": "💥咕噜┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiGuLuGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
     }
   ],
   "parses": [],
