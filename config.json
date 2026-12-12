@@ -2,48 +2,6 @@
     "spider": "./deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059",
     "sites": [
         {
-            "key": "Douban",
-            "name": "🐮【免费分享】🐮",
-            "type": 3,
-            "api": "csp_NewDouBanGuard",
-            "indexs": 1,
-            "searchable": 0,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
-        }, {
-            "key": "Doubanaaaa",
-            "name": "🐮【更新日期:20261212】🐮",
-            "type": 3,
-            "api": "csp_NewDouBanGuard",
-            "indexs": 1,
-            "searchable": 0,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
-        }, {
-            "key": "Wexconfig",
-            "name": "🐮配置┃中心🐮",
-            "type": 3,
-            "api": "csp_PanConfigGuard",
-            "searchable": 0,
-            "changeable": 0,
-            "indexs": 0,
-            "style": {
-                "type": "list"
-            }
-        }, {
-            "key": "MyPan",
-            "name": "🐮我的┃网盘🐮",
-            "type": 3,
-            "api": "csp_MyPanGuard",
-            "searchable": 0,
-            "changeable": 0,
-            "indexs": 0,
-            "style": {
-                "type": "list"
-            }
-        }, {
             "key": "WexAiGuLu",
             "name": "💥咕噜┃秒播💥",
             "type": 3,
